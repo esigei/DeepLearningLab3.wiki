@@ -83,8 +83,7 @@ plt.show()</code></pre>
 **Part 2**
 ** Logistic Regression**
 In part 2 of this lab we implemented Logistic regression using IMDB Movie Review Sentiment data consisting of 25,000 highly polarized movie reviews labeled as good or bad.The main goal of this part was to implement logistic regression,test with different parameters and analyze results to check on which parameter offers better outcomes- in this case better accuracy.We loaded data, split it into test and training set. We then created a sequential model,passed different parameters to the convolutinal neural network model. We then did the summary visualization on the tensorboard.Then we fit the data, and did plots using matplotlib.pyplot library. And we finally analyze accuracy results based on different parameters. The summary code is as shown below:
-<pre><code># MLP for the IMDB problem
-import numpy as np
+<pre><code>import numpy as np
 from keras.datasets import imdb
 from keras.models import Sequential
 from keras.layers import Dense, LSTM, Dropout, BatchNormalization
@@ -135,9 +134,6 @@ model.compile(loss='binary_crossentropy',
 
 tensorboard = TensorBoard(log_dir="logs/{}".format(NAME))
 print(model.summary())
-
-
-
 # Fit the model
 history = model.fit(
     X_train, y_train,
@@ -149,7 +145,6 @@ history = model.fit(
 # Final evaluation of the model
 scores = model.evaluate(X_test, y_test, verbose=0)
 print("Accuracy: %.2f%%" % (scores[1]*100))
-
 plt.plot(history.history['loss'])
 plt.plot(history.history['val_loss'])
 plt.title('model loss')
