@@ -1,0 +1,20 @@
+# **Introduction**
+This is CS5590 Lab3 repository on Deep Learning. This Lab focuses on linear and logistic regression using python neural network library-keras. This lab involves data visualization using Tensorboard.
+# **Objectives**
+The objective of this lab is as outlined below:
+1. Implement the Linear Regression with any data set of your choice except the datasets being discussed in the class
+a. Show the graph in TensorBoard
+b. Plot the loss and then change the below parameter and report your view how the result changes in each case
+a.	learning rate
+b.	batch size
+c.	optimizer
+d.	activation function
+
+
+2. Implement *Logistic Regression with any data set of your choice.
+
+a. Show the graph in TensorBoard
+b. Show the Loss in TensorBoard
+c. use score=model.evaluate(x_text,y_test) and then print(‘test accuracy’, score[1]) to print the accuracy
+c. Change three hyperparameter and report how the accuracy changes
+
